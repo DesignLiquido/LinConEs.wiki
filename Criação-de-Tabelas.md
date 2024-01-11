@@ -12,7 +12,7 @@ Os parâmetros `coluna` especificam os nomes das colunas da tabela, enquanto `ti
 O parâmetro `restricao` é opcional e pode ser introduzido quantas vezes for necessario para cada coluna, é utilizado para introduzir restrições como chave primaria, chave estrangeira, auto incremento, etc...
 
 
-## Exemplo de CRIAR TABELA em LinConEs
+## Exemplo do Comando Criar Tabela
 
 Vamos criar uma tabela chamada "Pessoas" com cinco colunas: IDPessoa, Sobrenome, Nome, Endereço e Cidade.
 ```
