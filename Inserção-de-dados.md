@@ -30,7 +30,7 @@ Perceba que não inserimos um número no campo IDCliente. A coluna IDCliente é 
 
 ## Inserir Dados Apenas em Colunas Específicas
 
-Também é possível inserir dados apenas em colunas específicas. A seguinte instrução SQL inserirá um novo registro, mas apenas nos campos "NomeCliente", "Cidade" e "País" (IDCliente será atualizado automaticamente):
+Também é possível inserir dados apenas em colunas específicas. A seguinte instrução LinConEs vai inserir um novo registro, mas apenas nos campos "NomeCliente", "Cidade" e "País" (IDCliente será atualizado automaticamente):
 ```
 INSERIR EM Clientes (NomeCliente, Cidade, Pais)
 VALORES ('José Silva', 'São Paulo', 'Brasil');
