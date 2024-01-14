@@ -9,7 +9,7 @@ CRIAR TABELA nome_tabela (
 ```
 Os parâmetros `coluna` especificam os nomes das colunas da tabela, enquanto `tipo_dado` especifica o tipo de dado que a coluna pode armazenar (ex: texto, inteiro, data, etc...).
 
-O parâmetro `restricao` é opcional e pode ser introduzido quantas vezes for necessario para cada coluna, é utilizado para introduzir restrições como chave primaria, chave estrangeira, auto incremento, etc...
+O parâmetro `restricao` é opcional e pode ser introduzido quantas vezes for necessario para cada coluna, é utilizado para introduzir [restrições](https://github.com/DesignLiquido/LinConEs/wiki/Restrições) como chave primaria, chave estrangeira, auto incremento, etc...
 
 
 ## Exemplo do Comando Criar Tabela
