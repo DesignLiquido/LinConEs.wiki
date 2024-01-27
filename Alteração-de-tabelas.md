@@ -33,12 +33,12 @@ Para renomear uma coluna em uma tabela, utilize a seguinte sintaxe:
 ALTERAR TABELA nome_da_tabela
 RENOMEAR COLUNA nome_antigo PARA nome_novo;
 ```
-## Alterar/Modificar Tipo de Dados
+## Modificar Tipo de Dados
 Para alterar o tipo de dados de uma coluna em uma tabela, utilize a seguinte sintaxe:
 
 ```
 ALTERAR TABELA nome_da_tabela
-ALTERAR COLUNA nome_da_coluna tipo_de_dados;
+MODIFICAR COLUNA nome_da_coluna tipo_de_dados;
 ```
 ## Exemplo de ALTERAR TABELA
 Considere a tabela "Pessoas":
@@ -78,7 +78,7 @@ Agora, queremos alterar o tipo de dados da coluna chamada "DataNascimento" na ta
 Usamos o seguinte comando:
 ```
 ALTERAR TABELA Pessoas
-ALTERAR COLUNA DataNascimento ano;
+MODIFICAR COLUNA DataNascimento ano;
 ```
 Observe que a coluna "DataNascimento" agora é do tipo ano e vai armazenar um ano em formato de dois ou quatro dígitos.
 
